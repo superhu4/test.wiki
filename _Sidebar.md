@@ -1,0 +1,3 @@
+Custom sidebar
+
+Hello world
